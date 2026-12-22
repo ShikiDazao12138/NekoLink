@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "NekoLink 手机控制",
+    "description": "通过局域网无线控制已配对手机：读取精简控件树、点按、滑动、输入文字、启动应用、按需截图；有 Root 时可用 shell，没有则使用无障碍。",
+    "detail": "docs/DETAIL.md"
+  }
+}

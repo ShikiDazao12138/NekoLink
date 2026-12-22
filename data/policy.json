@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "notes": "Hot policy for the DSH plugin. It only takes effect after scripts/hot-update.ps1 verifies a wired adb device and stamps this exact file hash. The core APK remains v1.0.8.",
+  "script": {
+    "baseBudgetMs": 12000,
+    "minBudgetMs": 15000,
+    "maxBudgetMs": 175000,
+    "clientGraceMs": 3000,
+    "endSettleMs": 250,
+    "endSettleActions": ["key", "tap", "click", "longpress", "launch"]
+  },
+  "actions": {
+    "launch": {
+      "settleMs": 0
+    },
+    "type": {
+      "retryOn": ["NO_FOCUS_INPUT"],
+      "retryWindowMs": 800,
+      "retryIntervalMs": 120
+    }
+  }
+}

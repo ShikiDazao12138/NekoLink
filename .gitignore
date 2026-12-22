@@ -1,0 +1,51 @@
+# Local device credentials and generated approvals
+data/devices.json
+data/policy.approved.json
+data/*.local.json
+*.local.json
+
+# Signing material and keystores (never commit)
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.der
+
+# Local environment / build secrets
+.env
+.env.*
+*.env.local
+local.properties
+
+# Build output and logs
+android/build/
+android/.gradle/
+android/local.properties
+*.class
+*.dex
+*.idsig
+*.log
+build*.log
+dist/NekoLink-unsigned.apk
+
+# Generated runtime screenshots / policy scratch
+.neko-shots/
+phone-shots/
+*.tmp
+
+# Dependencies and editor/OS noise
+node_modules/
+.gradle/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private backups and handoff material are intentionally kept outside the repo.
+# Only backups/README.md is public here.
+backups/*
+!backups/README.md

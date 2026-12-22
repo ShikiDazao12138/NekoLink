@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NekoLink</string>
+    <string name="accessibility_label">NekoLink 手机控制</string>
+    <string name="accessibility_desc">允许 NekoLink 读取屏幕控件、点按、滑动和输入文字，用于主人授权的局域网远程控制。</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "name": "neko-link",
+  "version": "1.1.4",
+  "private": true,
+  "type": "module",
+  "description": "Control paired Android phones over the LAN through NekoLink: compact accessibility tree, taps, text input, keys, screenshots and optional root shell.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  }
+}

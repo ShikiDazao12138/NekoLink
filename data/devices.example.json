@@ -1,0 +1,14 @@
+{
+  "default": "phone",
+  "devices": {
+    "phone": {
+      "label": "My Android Phone",
+      "id": "0123456789ab",
+      "model": "Example Phone Model",
+      "serial": "EXAMPLE123",
+      "host": "192.0.2.10",
+      "port": 48621,
+      "token": "replace-with-the-32-hex-token-shown-in-the-app"
+    }
+  }
+}

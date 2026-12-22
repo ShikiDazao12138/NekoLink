@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "launchSettleMs": 350,
+  "typeWaitMs": 800,
+  "typeRetryIntervalMs": 80,
+  "scriptEndSettleMs": 250
+}

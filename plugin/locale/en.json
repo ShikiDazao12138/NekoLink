@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "NekoLink phone control",
+    "description": "Control paired Android phones over the LAN: compact accessibility tree, taps, swipes, text input, app launch and on-demand screenshots, with optional root shell.",
+    "detail": "docs/DETAIL.md"
+  }
+}
