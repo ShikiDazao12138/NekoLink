@@ -147,6 +147,8 @@ NekoLink/
 - **Computer host**: DSH with host-plugin support, Node.js with built-in `fetch` (Node 22+ is fine), same LAN as the phone. `adb` is only needed for optional wired hot-policy pushes, not for normal control.
 - **Build tools**: JDK (project used JDK 21; source/target 8), Android SDK platform `android-35`'s `android.jar`, build-tools with `aapt2`, `d8`, `zipalign`, `apksigner`, plus Python 3 and PowerShell 5.1+ (or PowerShell 7) for the build script.
 
+> **Not locked to DSH:** NekoLink is not hard-bound to DeepSeek Harness — DSH is only the host adapter that ships and has been tested so far. The Android app exposes a plain local HTTP API, and you can hand the source to your own AI agent to re-run the adaptation for another host or agent runtime.
+
 ---
 
 ## Install the Android app
